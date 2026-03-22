@@ -1,0 +1,5 @@
+{
+  "email": "YOUR_GARMIN_EMAIL@example.com",
+  "password": "YOUR_GARMIN_PASSWORD",
+  "fetch_days": 1
+}
